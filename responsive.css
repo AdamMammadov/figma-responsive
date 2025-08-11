@@ -1,0 +1,25 @@
+ @media screen and (max-width: 750px) {
+  .login__page .login__left {
+    display: none;
+  }
+  .login__page .login__right {
+    width: 100%;
+}
+.login__page {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 20px;
+}
+.login__right__logo img {
+  width: 30%;
+  margin-bottom: 100px;
+  margin-top: 60px;
+}
+.login__right__logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+}
